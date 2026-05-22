@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bnvjcqeb41mn4"]
+
+[ext_resource type="Texture2D" uid="uid://b3wkycf6bcg0u" path="res://TP/Grassland.png" id="1"]
+[ext_resource type="AudioStream" uid="uid://c1d83yyyhdyo6" path="res://SY/Opening.wav" id="2"]
+[ext_resource type="Script" uid="uid://olgwo5s67ua" path="res://title_screen.gd" id="3"]
+
+[node name="TitleScreen" type="Node2D" unique_id=1639760806]
+script = ExtResource("3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1083930253]
+texture = ExtResource("1")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2024821848]
+stream = ExtResource("2")
+autoplay = true
